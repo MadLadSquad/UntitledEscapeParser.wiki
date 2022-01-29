@@ -1,3 +1,3 @@
 # Terminal Emulators/Widgets
-- ImTTY
-- UntitledVulkanTerminalEmulator
+- [ImTTY](https://github.com/MadLadSquad/ImTTY)
+- [UntitledVulkanTerminalEmulator](https://github.com/MadLadSquad/UntitledVulkanTerminalEmulator)
