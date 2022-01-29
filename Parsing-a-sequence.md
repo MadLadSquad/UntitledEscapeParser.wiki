@@ -39,6 +39,35 @@ To use the attributes array you can access any element using the index operator 
 ```cpp
 setBold(currentColour.attributes[Sequences::Attributes::Bold]);
 ```
+## Colours
+The following colours are the standart 16 terminal colours
+```cpp
+UEPTrueColour black = { 0, 0, 0, 255 };
+UEPTrueColour white = { 255, 255, 255, 255 };
+UEPTrueColour lightred = { 255, 0, 0, 255 };
+UEPTrueColour lightgreen = { 0, 255, 0, 255 };
+UEPTrueColour lightyellow = { 255, 255, 0, 255 };
+UEPTrueColour lightblue = { 0, 0, 255, 255 };
+UEPTrueColour lightmagenta = { 255, 0, 255, 255 };
+UEPTrueColour lightcyan = { 0, 255, 255, 255 };
+UEPTrueColour lightgrey = { 194, 194, 194, 255 };
+UEPTrueColour red = { 128, 0, 0, 255 };
+UEPTrueColour green = { 0, 128, 0, 255 };
+UEPTrueColour yellow = { 255, 128, 0, 255 };
+UEPTrueColour blue = { 0, 0, 128, 255 };
+UEPTrueColour magenta = { 128, 0, 128, 255 };
+UEPTrueColour cyan = { 0, 128, 128, 255 };
+UEPTrueColour grey = { 64, 64, 64, 255 };
+```
+and they can be modified at any time, while the 256 colour array `colours256` contains default definitions for the 256 XTerm colours. 
+
+While some users of the library might want to use the default 256 XTerm colours, others might want to define their own custom ones. This is why you have the option of making the 256 colour array mutable by defining the `UEP_CUSTOM_256` macro. This is what the macro does:
+```cpp
+#ifndef UEP_CUSTOM_256
+        static constexpr const
+#endif
+        UEPTrueColour colours256[256] =
+```
 # Parsing
 Coming soon!
 # Utilites
